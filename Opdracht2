@@ -1,0 +1,7 @@
+bron = input("Geef de bronfolder: ")
+bestemming = input("Geef de bestemmingsfolder: ")
+
+print("Bestanden worden gekopieerd")
+print("Van:", bron)
+print("Naar:", bestemming)
+print("Back-up succesvol uitgevoerd!")
