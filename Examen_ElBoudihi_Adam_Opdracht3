@@ -17,7 +17,7 @@ def opslaan():
     )
 
     if antwoord:
-        with open("C://leerlingenfiche.txt", "a") as file:
+        with open("C:\\Users\AdamElBoudihi\PycharmProjects\PythonProject\\6BI_Examen\leerlingenfiche.txt", "a") as file:
             file.write(naam.get())
             file.write(achternaam.get())
             file.write(studentennummer.get())
@@ -75,5 +75,3 @@ tk.Button(
 ).grid(row=4, column=0, padx=5, pady=10)
 
 root.mainloop()
-
-
