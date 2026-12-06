@@ -1,7 +1,14 @@
+#importeer alle bibliotheken
+import os 
+import shutill
+
+#vraag naar de folders
 bron = input("Geef de bronfolder: ")
 bestemming = input("Geef de bestemmingsfolder: ")
 
-print("Bestanden worden gekopieerd")
-print("Van:", bron)
-print("Naar:", bestemming)
-print("Back-up succesvol uitgevoerd!")
+#maak de folders aan
+os.mkdir(bestemming)
+#bestanden gekopieerd van bron naar bestemming folder
+shutill.copytree(bron,bestemming)
+
+print("Back-up is succesvol uitgevoerd")
