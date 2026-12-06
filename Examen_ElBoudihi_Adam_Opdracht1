@@ -1,3 +1,4 @@
+#importeer alle bibliotheken
 import os
 from datetime import datetime
 
