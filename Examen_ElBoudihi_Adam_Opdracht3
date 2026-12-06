@@ -1,3 +1,4 @@
+#importeer alle bibliotheken
 import tkinter as tk
 from tkinter import messagebox
 
